@@ -29,30 +29,27 @@ Releasing the same build for multiple platforms can be done by setting
 the desired flags for the `platforms` value.
 
 ```
-platforms=WINDOWS_32 | WINDOWS_64 | GOOGLE_APK
+platforms=WINDOWS_86_64 | GOOGLE_APK
 ```
 
-| Platform Flags | Description                                          |
-|:---------------|:-----------------------------------------------------|
-| `WINDOWS_32`   | Build for 32-bit Windows.                            |
-| `WINDOWS_64`   | Build for 64-bit Windows.                            |
-| `LINUX_32`     | Build for 32-bit Linux.                              |
-| `LINUX_64`     | Build for 64-bit Linux.                              |
-| `GOOGLE_APK`   | Build for Android using Google Play as the APK type. |
-| `AMAZON_APK`   | Build for Android using Amazon as the APK type.      |
-| `OUYA_APK`     | Build for Android using OUYA as the APK type.        |
-| `HTML5`        | Build the HTML5 release.                             |
-
-If both `WINDOWS_32` and `WINDOWS_64` or `LINUX_32` and `LINUX_64` are
-set, both the 32-bit and 64-bit executables will be in the same release
-folder. To put them in different release folders, use two AgkBuild
-calls, one for each.
+| Platform Flags  | Description                                                   |
+|:----------------|:--------------------------------------------------------------|
+| `WINDOWS_86`    | Build for 32-bit Windows.                                     |
+| `WINDOWS_64`    | Build for 64-bit Windows.                                     |
+| `WINDOWS_86_64` | Build both 32- and 64-bit Windows in the same release folder. |
+| `LINUX_86`      | Build for 32-bit Linux.                                       |
+| `LINUX_64`      | Build for 64-bit Linux.                                       |
+| `LINUX_86_64`   | Build both 32- and 64-bit Linux in the same release folder.   |
+| `GOOGLE_APK`    | Build for Android using Google Play as the APK type.          |
+| `AMAZON_APK`    | Build for Android using Amazon as the APK type.               |
+| `OUYA_APK`      | Build for Android using OUYA as the APK type.                 |
+| `HTML5`         | Build the HTML5 release.                                      |
 
 Executable naming follows AppGameKit's naming convention. On Linux, the
 executable always has a suffix on '32' or '64' to indicate which
 architecture it is for. On Windows, the executable does not have a
-suffix unless both the 32- and 64-bit versions are built at once. In
-this case, the 64-bit executable will have a suffix of '64'.
+suffix unless building `WINDOWS_86_64`. In this case, the 64-bit executable will 
+have a suffix of '64'.
 
 ## Release Naming
 
@@ -195,13 +192,3 @@ can also change the settings with your AgkBuild call.
 |:-----------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `html5_commands_used`  | Setting to HTML5_COMMANDS_2D_ONLY will reduce the file size which will improve loading times, but all 3D commands will be disabled. Valid values:<ul><li>HTML5_COMMANDS_2D_ONLY</li><li>HTML5_COMMANDS_2D_AND_3D</li></ul> |
 | `html5_dynamic_memory` | Setting to True will Disables some optimizations, but allows your app to use more than 256MB of RAM.                                                                                                                       |
-
-## Archiving
-
-Archiving is available for all platforms except for Android APKs, which
-are already packaged as a single file. To archive all output folders
-created for an AgkBuild, use
- 
-  ```
- archive_output=True
- ```
