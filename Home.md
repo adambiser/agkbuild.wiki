@@ -1,1 +1,11 @@
-Welcome to the agkbuild wiki!
+# The AgkBuild Wiki
+
+AgkBuild is a script to facilitate building AppGameKit Classic project for multiple releases.
+
+Currently this script is Windows only and requires Python 3.7+.
+
+This is a personal tool that I'm making available for others to use.  By using it, you understand and agree that you are doing so at your own risk and that I will not be held responsible for any problems that occur, including but not limited to loss of data.
+
+# What's New This Release
+
+Everything!
