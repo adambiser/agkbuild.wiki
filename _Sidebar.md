@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Using AgkBuild]]
-* [[The AgkBuild File]]
+* [[The Agkbuild File]]
