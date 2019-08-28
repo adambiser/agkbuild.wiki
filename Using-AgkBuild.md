@@ -1,5 +1,3 @@
-# Using AgkBuild
-
 The syntax of the agkbuild script is 
 
 `agkbuild.py` *agkbuildfile*
