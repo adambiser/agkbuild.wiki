@@ -56,7 +56,7 @@ have a suffix of '64'.
 Release folders are named using this format:
 
 ```
-project_name[_release_name][_version]_platform
+project_name[_version]_platform[_release_name]
 ```
 
 By default, `project_name` is set to the base file name of the project
@@ -79,7 +79,8 @@ release_name="Steam"
 ### Version
  
 If you want AgkBuild to recognize what version of the game is being
-built, add a `VERSION` constant to your `main.agc` file.
+built, add a `VERSION` constant to your `main.agc` file. The
+`MAJOR.MINOR[.PATCH]` version scheme is preferred.
 
 ```
 #constant VERSION "1.0"
@@ -123,13 +124,14 @@ within your main.agc file.
 
 ## Including Additional Files
 
-By default, the game executable, the media folder, and the Plugins
-folder (if available) are copied to the release folder. To include
-additional files, use the `include_files` parameter. This parameter
-accepts a list of tuples in which the first item of each tuple is the
-path to the source file relative to the project file and the second item
-is the folder in which it will be placed relative to the output folder.
-The source file can contain glob wildcards.
+By default, the game executable, the media folder, the "icon.ico" file
+(if available, Linux and Windows only), and the Plugins folder (if
+available) are copied to the release folder. To include additional
+files, use the `include_files` parameter. This parameter accepts a list
+of tuples in which the first item of each tuple is the path to the
+source file relative to the project file and the second item is the
+folder in which it will be placed relative to the output folder. The
+source file can contain glob wildcards.
 
 ## Excluding Media Files
 
