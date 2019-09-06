@@ -13,6 +13,7 @@ This is a personal tool that I'm making available for others to use. By using it
   * Ubuntu 18.04 amd64
   * Ubuntu 16.04 i386
   * Mint 19.2 Cinnammon amd64 
+  * SteamOS
 * Added NSIS installer creation.
   * The necessary DirectX setup files are included.
 
