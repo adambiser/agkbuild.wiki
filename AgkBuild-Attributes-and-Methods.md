@@ -23,7 +23,7 @@ This method cannot be used for `GOOGLE_APK`, `AMAZON_APK`, or `OUYA_APK`.
 ## create_debian_package
 
 Creates a Debian package using the files in a platform's release folder.
-The release folder is not removed during this process.
+By default, the release folder is not removed during this process.
 
 By default, the game will be installed to /usr/<usr_subfolder>/<package_name> where usr_subfolder defaults to "games".
 
@@ -58,6 +58,7 @@ https://windowspackager.org/
         Defaults to "A game created with AppGameKit."
     :param categories: The categories in which this entry should be shown.  This is used in the package .desktop
         file.  Defaults to ("Game",)
+    :param remove_release_folder: When True, the release folder will be removed after the Debian package is created.
 
 ## create_linux_setup_script
 
@@ -71,7 +72,7 @@ Valid platform flags are: `LINUX_86`, `LINUX_64`, and `LINUX_86_64`.
 ## create_nsis_installer
 
 Creates a Windows installer from the release folder for the given platforms.
-The release folder is not removed during this process.
+By default, the release folder is not removed during this process.
 
 Valid platform flags are `WINDOWS_86`, `WINDOWS_64`, and `WINDOWS_86_64`.
 `WINDOWS_86_64` will create an installer that extracts either the 32- or 64-bit executable depending on the
@@ -91,3 +92,4 @@ https://nsis.sourceforge.io/Main_Page
         `!define NAME "VALUE"`.
     :param inline_template: When False (the default), the agkbuild.nsi file is added using `!include`.  When True,
         the file is added inline at the bottom of the generated script file.
+    :param remove_release_folder: When True, the release folder will be removed after the NSIS installer is created.

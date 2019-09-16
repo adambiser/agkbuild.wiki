@@ -8,6 +8,12 @@ This is a personal tool that I'm making available for others to use. By using it
 
 # What's New
 
+## 0.3
+* Added `remove_release_folder` parameter to `create_debian_package` and `create_nsis_installer`.
+* Added `nsis_info`, `debian_info`, `create_linux_setup_script`, and `archive` to `AgkBuild` call.
+* The `apk_app_name` value for AgkBuild now defaults to `project_name` when it is set.
+* Works with AppGameKit Classic 2019.09.10, ie: added `snapchat_client_id` and removed x86 from Android exports.
+
 ## 0.2
 * Added Debian package creation. Tested on virtual machines of:
   * Ubuntu 18.04 amd64
