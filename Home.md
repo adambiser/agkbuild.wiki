@@ -8,6 +8,9 @@ This is a personal tool that I'm making available for others to use. By using it
 
 # What's New
 
+## 2019.11.27
+* Updated to be current with the 2019.11.27 AppGameKit Classic release.
+
 ## 0.3
 * Added `remove_release_folder` parameter to `create_debian_package` and `create_nsis_installer`.
 * Added `nsis_info`, `debian_info`, `create_linux_setup_script`, and `archive` to `AgkBuild` call.

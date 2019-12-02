@@ -32,18 +32,21 @@ the desired flags for the `platforms` value.
 platforms=WINDOWS_86_64 | GOOGLE_APK
 ```
 
-| Platform Flags  | Description                                                   |
-|:----------------|:--------------------------------------------------------------|
-| `WINDOWS_86`    | Build for 32-bit Windows.                                     |
-| `WINDOWS_64`    | Build for 64-bit Windows.                                     |
-| `WINDOWS_86_64` | Build both 32- and 64-bit Windows in the same release folder. |
-| `LINUX_86`      | Build for 32-bit Linux.                                       |
-| `LINUX_64`      | Build for 64-bit Linux.                                       |
-| `LINUX_86_64`   | Build both 32- and 64-bit Linux in the same release folder.   |
-| `GOOGLE_APK`    | Build for Android using Google Play as the APK type.          |
-| `AMAZON_APK`    | Build for Android using Amazon as the APK type.               |
-| `OUYA_APK`      | Build for Android using OUYA as the APK type.                 |
-| `HTML5`         | Build the HTML5 release.                                      |
+| Platform Flags  | Description                                                                                             |
+|:----------------|:--------------------------------------------------------------------------------------------------------|
+| `WINDOWS_86`    | Build for 32-bit Windows.                                                                               |
+| `WINDOWS_64`    | Build for 64-bit Windows.                                                                               |
+| `WINDOWS_86_64` | Build both 32- and 64-bit Windows in the same release folder.                                           |
+| `LINUX_86`      | Build for 32-bit Linux.                                                                                 |
+| `LINUX_64`      | Build for 64-bit Linux.                                                                                 |
+| `LINUX_86_64`   | Build both 32- and 64-bit Linux in the same release folder.                                             |
+| `GOOGLE_APK`    | Build Android app that uses Google Play Services or ARCore.                                             |
+| `AMAZON_APK`    | Build Android app that uses Amazon IAP.                                                                 |
+| `OUYA_APK`      | Build Android app that uses OUYA SDK or one with a minimal footprint (no Facebook, Ads, Firebase, etc). |
+| `HTML5`         | Build the HTML5 release.                                                                                |
+
+
+
 
 Executable naming follows AppGameKit's naming convention. On Linux, the
 executable always has a suffix on '32' or '64' to indicate which
